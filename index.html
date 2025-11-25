@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Good Night Bhaghyashri Ji</title>
+<style>
+  body {
+    margin: 0;
+    font-family: 'Georgia', serif; /* Elegant, classic font */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    /* High-quality starry night sky image */
+    background: url('https://images.unsplash.com/photo-1535227748882-7e72b4c5035f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTc2NTZ8MHwxfHNlYXJjaHwxfHxzdGFycnklMjBuaWdodCUyMHNreXxlbnwwfDB8fHwxNzAzNjA0MjQyfDA&ixlib=rb-4.0.3&q=80&w=1080') no-repeat center center fixed;
+    background-size: cover;
+    /* Ensure the sky is dominant */
+    background-color: #0d0d1a; 
+    color: white;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.9);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .card {
+    /* Very dark, almost black background with opacity */
+    background: rgba(10, 10, 25, 0.85); 
+    padding: 40px 60px;
+    border-radius: 15px;
+    /* Subtle glowing border effect */
+    box-shadow: 0 0 40px rgba(173, 216, 230, 0.5); 
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px); /* Stronger blur for deep space feel */
+    max-width: 80%;
+    animation: fadeIn 3s ease-in-out;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+  }
+
+  h1 {
+    font-size: 5.5em;
+    margin-bottom: 5px;
+    letter-spacing: 5px;
+    font-weight: 700;
+    font-family: 'Brush Script MT', cursive;
+    color: #FFEE99; /* Soft, moonlight yellow */
+    text-shadow: 0 0 10px #ffee99, 0 0 20px #ffee99;
+  }
+
+  p {
+    font-size: 1.6em;
+    margin: 10px 0;
+    line-height: 1.5;
+  }
+  
+  .special-line {
+    font-size: 2.2em; /* Emphasizing the main message */
+    margin: 25px 0;
+    color: #ADD8E6; /* Light Blue for a calming effect */
+    text-transform: capitalize;
+  }
+
+  .love-line {
+    font-size: 1.4em;
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px dashed rgba(255, 255, 255, 0.3);
+    color: #FFB6C1; /* Light Pink/Lavender for love */
+    font-weight: 600;
+  }
+
+  /* Star animation */
+  .star {
+    position: absolute;
+    background-color: #f7f7e9;
+    border-radius: 50%;
+    opacity: 0;
+    animation: twinkle linear infinite;
+  }
+
+  @keyframes twinkle {
+    0% { opacity: 0; transform: scale(0.5); }
+    50% { opacity: 1; transform: scale(1); }
+    100% { opacity: 0; transform: scale(0.5); }
+  }
+
+  /* Shooting star animation */
+  .shooting-star {
+    position: absolute;
+    background: linear-gradient(to right, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0));
+    width: 280px;
+    height: 4px;
+    transform: rotate(-45deg);
+    animation: shoot 10s infinite ease-in-out;
+    opacity: 0;
+  }
+
+  @keyframes shoot {
+    0% { top: -200px; left: -200px; opacity: 0; }
+    5% { opacity: 1; }
+    10% { opacity: 0; }
+    100% { opacity: 0; }
+  }
+  /* shooting star delays for staggered effect */
+  .shooting-star:nth-child(1) { animation-delay: 2s; }
+  .shooting-star:nth-child(2) { animation-delay: 9s; top: 15%; left: 80%; }
+  .shooting-star:nth-child(3) { animation-delay: 17s; top: 60%; left: 5%; }
+</style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Good Night</h1>
+    <p>My dearest Bhaghyashri Ji,</p>
+    
+    <p class="special-line">Come, lie down and sleep next to me.</p>
+    
+    <p class="love-line">I love you, my Jaanu.</p>
+    
+    <p style="font-size: 1.3em; margin-top: 25px; opacity: 0.8;">
+      Wishing you the sweetest dreams and a peaceful night's rest.
+    </p>
+  </div>
+
+  <script>
+    // Twinkling stars
+    for (let i = 0; i < 180; i++) {
+      let star = document.createElement('div');
+      star.className = 'star';
+      star.style.width = star.style.height = (Math.random() * 2 + 1) + 'px';
+      star.style.top = Math.random() * 100 + '%';
+      star.style.left = Math.random() * 100 + '%';
+      star.style.animationDelay = (Math.random() * 6) + 's';
+      star.style.animationDuration = (Math.random() * 3 + 2) + 's';
+      document.body.appendChild(star);
+    }
+    
+    // Shooting stars
+    for (let i = 0; i < 3; i++) {
+      let shootingStar = document.createElement('div');
+      shootingStar.className = 'shooting-star';
+      document.body.appendChild(shootingStar);
+    }
+  </script>
+
+</body>
+</html>
